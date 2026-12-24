@@ -101,8 +101,13 @@ try {
                 if ($b) { [IO.File]::WriteAllBytes("$mod\font_lib_efigs.gfx", $b); $font = $true }
                 else { Write-Host "UYARI: $g bu yamanın hazırlandığı sürümle aynı değil, kullanılmadı." -ForegroundColor Yellow }
             }
-            $metin = if ($font) { 'strings_tr.gxt2' } else { 'strings_tr_sade.gxt2' }
-            Copy-Item -LiteralPath "$src\$metin" "$mod\strings_tr.gxt2" -Force
+            if ($font) { Copy-Item -LiteralPath "$src\strings_tr.gxt2" "$mod\strings_tr.gxt2" -Force }
+            else {
+                # Yazı tipi yoksa oyunda bulunmayan harfleri i/I yap (build.py --no-dotted ile aynı sonuç)
+                $t = [IO.File]::ReadAllText("$src\strings_tr.gxt2")
+                $t = $t.Replace([string][char]0x268, 'i').Replace([string][char]0x197, 'I').Replace([string][char]0x131, 'i').Replace([string][char]0x130, 'I')
+                [IO.File]::WriteAllText("$mod\strings_tr.gxt2", $t, (New-Object Text.UTF8Encoding $false))
+            }
             $fontXml = if ($font) { "`r`n        <Resource>`r`n            <StreamingFile>font_lib_efigs.gfx</StreamingFile>`r`n        </Resource>" } else { '' }
             $xml = "<EasyInstall>`r`n    <Name>RDR2 Turkce Yama</Name>`r`n    <Author>mrcaspiann</Author>`r`n    <Version>1.0.0</Version>`r`n    <Link>https://github.com/mrcaspiann/RDR2-Turkce-Yama</Link>`r`n    <Metadata>`r`n    </Metadata>`r`n    <Resources>`r`n        <Resource>`r`n            <DataFile>strings_tr.gxt2</DataFile>`r`n        </Resource>$fontXml`r`n    </Resources>`r`n</EasyInstall>`r`n"
             [IO.File]::WriteAllText("$mod\install.xml", $xml, (New-Object Text.UTF8Encoding $false))
