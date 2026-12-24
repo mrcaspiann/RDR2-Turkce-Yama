@@ -1,0 +1,4 @@
+# Oyunun ekranda KENDISI buyuk harfe cevirdigi anahtarlar (i -> I hatasi olusur).
+# Bu anahtarlarin cevirisi build.py tarafindan Turkce kurala gore (i->İ, ı->I) onceden buyutulur.
+# Bicim: 0xHASH  [aciklama]   -- her biri oyunda ekranda dogrulanarak eklenir.
+0x11938B7F  PM_QUIT_GAME   pauza menusu "Quit Game" (2026-12-05 ekranda dogrulandi)
