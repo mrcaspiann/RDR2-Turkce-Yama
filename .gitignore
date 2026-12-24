@@ -1,0 +1,11 @@
+# Rockstar'a ait dosyalar depoya girmez
+/source_en/
+/backup/
+*.gfx
+*.gxt2
+*.rpf
+*.dll
+*.asi
+/work/
+/tools/charset.txt
+__pycache__/
