@@ -1,39 +1,117 @@
-# Red Dead Redemption 2 – Türkçe Yama (Hikâye Modu)
+# Red Dead Redemption 2 – Türkçe Yama
 
-Red Dead Redemption 2 (PC) için gayriresmî Türkçe yama. Yama oyunun **İngilizce** dilinin yerine geçer. Oyunun kendi dosyalarını **değiştirmez**: metinler Lenny's Mod Loader (LML) ile oyun çalışırken yüklenir.
+Red Dead Redemption 2 Hikâye Modu için Türkçe yama. Menüler, altyazılar, görevler, HUD ve ipuçları Türkçe. Adım adım kurulum, kolay kaldırma.
 
-> ⚠️ **Yalnızca Hikâye Modu içindir.** Red Dead Online'a girmeden önce `Kapat.bat` çalıştırın. Online'da mod yükleyici veya değiştirilmiş dosya kullanmak hesabınızın engellenmesine yol açabilir.
+**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/) · **Steam rehberi:** [aç](https://steamcommunity.com/sharedfiles/filedetails/?id=3862503227)
 
-**Neler Türkçe:**
-- Menüler, ayarlar ve yükleme ekranı yazıları
-- Görevler ve hedefler, HUD ve ipuçları
-- Ara sahne ve oyun içi altyazılar
+## Yama Hakkında
+
+Arthur Morgan'ın hikâyesini artık Türkçe yaşayın! Bu yama oyunun **İngilizce** dilinin yerine geçer ve **Hikâye Modu**'nu Türkçe yapar.
+
+### ÖNEMLİ: Red Dead Online
+
+**Bu yama yalnızca Hikâye Modu içindir.** Red Dead Online'a girmeden önce mutlaka **Kapat.bat** çalıştırın. Online'da mod yükleyici veya değiştirilmiş dosya kullanmak **hesabınızın engellenmesine** yol açabilir. Hikâye Modu'na dönünce **Ac.bat** yamayı yeniden açar.
+
+### Neler Türkçe?
+
+- Ana menü, ayarlar ve duraklatma menüsü
+- Ara sahne ve oyun içi diyalog altyazıları
+- Görevler, hedefler, HUD ve ipuçları
 - Günlük, ansiklopedi, kataloglar ve eşya açıklamaları
+- Yükleme ekranı yazıları
 
-Yazı tiplerine oyunda bulunmayan `ı` ve `İ` harfleri eklenebilir (aşağıda 4. adım).
+### Özellikler
 
-İstatistik: 191 479 benzersiz metin, oyundaki 256 890 satırın 244 779'u. Kalan satırların çoğu özel ad gibi çevrilmesi gerekmeyen metinlerdir.
+- ~191.000 benzersiz metin çevrildi (oyundaki satırların %95'i). Kalanların çoğu çevrilmesi gerekmeyen özel adlar.
+- Oyunda bulunmayan **ı** ve **İ** harfleri yazı tiplerine eklenir (Kurulum, 4. adım).
+- Büyük harfli yazılarda Türkçe kelimeler "İ", İngilizce adlar "I" ile görünür: HİKÂYE, ama SOCIAL CLUB.
+- Oyunun kendi dosyalarını değiştirmez.
+- Kayıt dosyalarına (save) dokunmaz, istediğiniz zaman kaldırılabilir.
 
-## Kurulum (oyuncular için)
+*Not: Seslendirme İngilizcedir. Açılıştaki yazılar ve bölüm başlıkları videoya gömülü olduğu için İngilizce kalır.*
 
-1. **Mod yükleyiciyi kurun.** Bunlar başkalarının programlarıdır, bu yüzden pakette yoktur:
-   - [ScriptHookRDR2](http://www.dev-c.com/rdr2/scripthookrdr2/): arşivdeki `bin\dinput8.dll` ve `bin\ScriptHookRDR2.dll` dosyalarını oyun klasörüne (`RDR2.exe` yanına) kopyalayın.
-   - [Lenny's Mod Loader RDR](https://www.rdr2mods.com) (Downloads › Tools): arşivdeki `ModLoader` klasörünün **içindekileri** oyun klasörüne kopyalayın.
-2. [Releases](../../releases) sayfasından `RDR2-Turkce-Yama-vX.Y.zip` dosyasını indirin ve herhangi bir klasöre çıkarın.
-3. `Kur.bat` dosyasını çalıştırın. Oyun klasörünü kendisi bulur, bulamazsa yolunu sorar.
-4. **Tam Türkçe harfler için yazı tipi (önerilir).** Bu adım yapılmazsa yama çalışır, ancak `ı/İ` yerine `i/I` görünür ("Kapalı" yerine "Kapali").
-   - [OpenIV](https://openiv.com) ile *Red Dead Redemption 2* klasörünü açın.
-   - `update_4.rpf\x64\patch\data\cdimages\scaleform_frontend.rpf` içindeki `font_lib_efigs.gfx` dosyasını **Export** ile `Kur.bat`'ın yanına çıkarın.
-   - `Kur.bat`'ı yeniden çalıştırın. Türkçe harfleri dosyaya kendisi ekler.
-5. Oyunda dil **English** olarak kalmalıdır.
+## İndirme
 
-**Açma ve kapatma:** Online'dan önce `Kapat.bat`, Hikâye Modu'na dönünce `Ac.bat`. Kapalıyken diğer LML/ASI modları da yüklenmez.
+**[► Türkçe Yamayı İndir (GitHub)](https://github.com/mrcaspiann/RDR2-Turkce-Yama/releases/latest)**
 
-**Kaldırma:** `Kaldir.bat`. ScriptHookRDR2 ve LML yerinde kalır, çünkü başka modlar kullanıyor olabilir.
+Açılan sayfada **Assets** kısmındaki **RDR2-Turkce-Yama-v1.0.zip** dosyasına tıklayın (yaklaşık 5 MB).
 
-**Oyun güncellenirse:** Genellikle yalnızca ScriptHookRDR2 ve LML'in yeni sürümü gerekir. Yeni eklenen metinler İngilizce görünür.
+**Ayrıca gerekenler** (başkalarının programları olduğu için pakette yoktur):
 
-> Yama kayıt dosyalarına (save) dokunmaz.
+- [ScriptHookRDR2](https://www.dev-c.com/rdr2/scripthookrdr2/) (zorunlu)
+- [Lenny's Mod Loader RDR](https://www.rdr2mods.com/downloads/rdr2/tools/76-lennys-mod-loader-rdr/) (zorunlu)
+- [OpenIV](https://openiv.com) (isteğe bağlı, yalnızca ı ve İ harfleri için)
+
+## Kurulum
+
+*Oyun klasörü: Steam > Red Dead Redemption 2 > sağ tık > Yönet > Yerel dosyalara göz at. RDR2.exe dosyasının bulunduğu klasördür.*
+
+### 1. ScriptHookRDR2
+
+Zip içindeki **bin** klasöründen **dinput8.dll** ve **ScriptHookRDR2.dll** dosyalarını oyun klasörüne kopyalayın.
+
+### 2. Lenny's Mod Loader
+
+Zip içindeki **ModLoader** klasörünün **içindekileri** (klasörün kendisini değil) oyun klasörüne kopyalayın. **vfs.asi** dosyası RDR2.exe'nin yanında olmalı.
+
+### 3. Türkçe Yama
+
+1. Oyunu kapatın.
+2. İndirdiğiniz zip dosyasını herhangi bir klasöre çıkarın.
+3. **Kur.bat** dosyasına çift tıklayın. Oyun klasörü otomatik bulunur.
+4. "Türkçe yama kuruldu." yazısını görünce pencereyi kapatın.
+5. Oyunda dil **English** olarak kalmalı (yama İngilizcenin yerine geçer).
+
+Yama bu hâliyle çalışır, ama ı ve İ yerine i ve I görünür ("Kapalı" yerine "Kapali").
+
+### 4. Tam Türkçe harfler: ı ve İ (önerilir)
+
+Bu harfler oyunun yazı tipinde yok. Telif nedeniyle oyunun yazı tipi dosyasını paylaşmıyoruz; dosyayı kendi oyununuzdan çıkarırsınız, gerisini Kur.bat yapar.
+
+1. OpenIV'i açın ve Red Dead Redemption 2'yi seçin.
+2. Şu yolu açın: **update_4.rpf > x64 > patch > data > cdimages > scaleform_frontend.rpf**
+3. **font_lib_efigs.gfx** dosyasına sağ tıklayıp **Export** seçin ve Kur.bat'ın yanına kaydedin.
+4. **Kur.bat** dosyasını yeniden çalıştırın.
+
+**Oyun klasörü bulunamazsa:** Kur.bat klasörün yolunu sorar, yolu yapıştırın.
+
+## Kaldırma
+
+**Kaldir.bat** dosyasını çalıştırın. Oyun İngilizceye döner.
+
+ScriptHookRDR2 ve Lenny's Mod Loader yerinde kalır, çünkü başka modlarınız kullanıyor olabilir. Online oynayacaksanız ayrıca **Kapat.bat** çalıştırın.
+
+## Sık Sorulan Sorular
+
+**Oyun hâlâ İngilizce.**  
+Oyun dilinin English olduğunu ve dinput8.dll, ScriptHookRDR2.dll, vfs.asi dosyalarının RDR2.exe'nin yanında bulunduğunu kontrol edin. Daha önce Kapat.bat çalıştırdıysanız Ac.bat çalıştırın.
+
+**Oyun güncellendi, açılmıyor veya İngilizce oldu.**  
+Önce ScriptHookRDR2 ve Lenny's Mod Loader'ın yeni sürümlerini kurun.
+
+**"Hazırlandığı sürümle aynı değil" uyarısı alıyorum.**  
+OpenIV'de doğru dosyayı çıkardığınızdan emin olun (update_4.rpf içindeki). Yama 1491.50 sürümüyle denendi.
+
+**Kur.bat "Gerekli mod yükleyicisi eksik" diyor.**  
+Eksik dosyanın adını ve nereden indirileceğini kendisi yazar. Kurulumun 1. ve 2. adımlarını tamamlayıp Kur.bat'ı yeniden çalıştırın.
+
+**Yazılarda ı ve İ yok.**  
+Kurulumun 4. adımını yapın.
+
+**Kur.bat hata veriyor.**  
+Sağ tıklayıp "Yönetici olarak çalıştır" deneyin.
+
+**Antivirüs uyarı veriyor.**  
+Kur.bat kısa bir PowerShell betiğini çalıştırır, Not Defteri ile okuyabilirsiniz.
+
+**Kayıtlarım silinir mi?**  
+Hayır. Yama kayıt dosyalarına dokunmaz.
+
+**Oyunun tamamı test edildi mi?**  
+Hayır, her bölüm baştan sona denetlenmedi. Gördüğünüz hataları bildirin.
+
+**Çeviri hatası buldum.**  
+Steam rehberinin yorumlarına veya GitHub'da [Issues](https://github.com/mrcaspiann/RDR2-Turkce-Yama/issues) bölümüne yazın. Ekran görüntüsü ve oyunun neresinde olduğunu eklerseniz çok yardımcı olur.
 
 ## Eklenen dosyalar
 
@@ -42,13 +120,6 @@ Yazı tiplerine oyunda bulunmayan `ı` ve `İ` harfleri eklenebilir (aşağıda 
 | `lml\turkce_yama\install.xml` | LML mod tanımı |
 | `lml\turkce_yama\strings_tr.gxt2` | Türkçe metinler |
 | `lml\turkce_yama\font_lib_efigs.gfx` | Sizin dosyanızdan üretilen yazı tipi (4. adım yapıldıysa) |
-
-## Bilinen sınırlamalar
-
-- Açılıştaki el yazısı ekranlar ve bölüm başlıkları **video** içine gömülüdür, İngilizce kalır. Altyazıları Türkçedir.
-- Seslendirme İngilizcedir.
-- Büyük harfli yazı tiplerinde Türkçe kelimeler `İ`, İngilizce adlar `I` ile çizilir (HİKÂYE, SOCIAL CLUB). Kelimenin dili otomatik belirlenir, nadiren yanılabilir.
-- Oyunun tamamı baştan sona oynanarak denetlenmemiştir. Gördüğünüz hataları bildirin.
 
 ## Yamayı kaynaktan derlemek (geliştiriciler için)
 
@@ -96,8 +167,14 @@ py -I tools\make_delta.py backup\fonts\font_lib_efigs.gfx kurulum\font_fark.bin
 - **Türkçe i sorunu:** Bazı yazı tipleri küçük `i` harfini `I` gibi çizer. Bu yüzden Türkçe kelimelerdeki `i`, ayrı bir harfle (U+0268) yazılır. Normal yazı tiplerinde `i`, büyük harfli olanlarda `İ` görünür.
 - **Yer tutucular olduğu gibi kalmalıdır:** `~INPUT_…~`, `~z~`, `%s`, `<font …>`, `{0}`.
 
-## Katkı
-Hata veya çeviri önerisi için Issue açın. Mümkünse ekran görüntüsü ve geçtiği yeri (görev adı) ekleyin.
+## Teşekkürler
 
-## Yasal
-Gayriresmî hayran çalışmasıdır. Rockstar Games / Take-Two Interactive ile bağlantısı yoktur. Red Dead Redemption 2 ve ilgili markalar sahiplerine aittir. Bu repo ve paket oyunun özgün dosyalarını, ScriptHookRDR2'yi veya LML'i içermez. Çeviriler özgün oyun metinlerine dayanır ve o metinlerin hakları sahiplerine aittir. Oyunu yasal olarak satın almış olmanız gerekir.
+Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi** unutmayın.
+
+**Diğer Türkçe yamalarım:**
+
+- [Blacksad: Under the Skin](https://steamcommunity.com/sharedfiles/filedetails/?id=3847568894)
+- [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3848775853)
+- [Mafia: Definitive Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3852054131)
+
+*Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. Rockstar Games / Take-Two Interactive ile bağlantısı yoktur. Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.*
