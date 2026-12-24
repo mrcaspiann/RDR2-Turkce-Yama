@@ -1,0 +1,34 @@
+﻿RED DEAD REDEMPTION 2 - TÜRKÇE YAMA v1.0 (HİKÂYE MODU)
+======================================================
+
+ÖNEMLİ: Red Dead Online'a girmeden önce Kapat.bat çalıştırın.
+Online'da mod kullanmak hesabınızın engellenmesine yol açabilir.
+
+KURULUM
+1. Mod yükleyiciyi kurun (pakette yoktur):
+   - ScriptHookRDR2: http://www.dev-c.com/rdr2/scripthookrdr2/
+     bin\dinput8.dll ve bin\ScriptHookRDR2.dll dosyalarını
+     RDR2.exe yanına kopyalayın.
+   - Lenny's Mod Loader RDR: https://www.rdr2mods.com (Downloads > Tools)
+     ModLoader klasörünün içindekileri RDR2.exe yanına kopyalayın.
+2. Zip'i tamamen çıkarın ve Kur.bat dosyasını çalıştırın.
+3. Tam Türkçe harfler (ı, İ) için - önerilir:
+   - OpenIV (https://openiv.com) ile oyunu açın.
+   - update_4.rpf\x64\patch\data\cdimages\scaleform_frontend.rpf
+     içindeki font_lib_efigs.gfx dosyasını Kur.bat'ın yanına çıkarın (Export).
+   - Kur.bat'ı yeniden çalıştırın.
+   Bu adım yapılmazsa ı/İ yerine i/I görünür.
+4. Oyunda dil "English" olarak kalmalıdır.
+
+AÇMA / KAPATMA
+Kapat.bat: Online'dan önce. Ac.bat: Hikâye Modu'na dönünce.
+
+KALDIRMA
+Kaldir.bat dosyasını çalıştırın.
+
+OYUN GÜNCELLENİRSE
+Önce ScriptHookRDR2 ve LML'in yeni sürümlerini kurun.
+
+Yama oyunun kendi dosyalarını ve kayıt dosyalarını değiştirmez.
+Gayriresmî hayran çalışmasıdır. Rockstar Games / Take-Two ile bağlantısı yoktur.
+Kaynak ve hata bildirimi: https://github.com/mrcaspiann/RDR2-Turkce-Yama
