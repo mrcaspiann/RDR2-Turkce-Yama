@@ -174,7 +174,7 @@ Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi
 **Diğer Türkçe yamalarım:**
 
 - [Blacksad: Under the Skin](https://steamcommunity.com/sharedfiles/filedetails/?id=3847568894)
-- [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3848775853)
+- [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3862697489)
 - [Mafia: Definitive Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3852054131)
 
 *Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. Rockstar Games / Take-Two Interactive ile bağlantısı yoktur. Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.*
